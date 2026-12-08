@@ -17,7 +17,7 @@
             <ul>
                 <li><a href="/index.html">home</a></li>
                 <li><a href="/aboutme/">about me</a></li>
-                <li><a href="/myworks/">works</a></li>
+                <li><a href="/myworks/">my works</a></li>
                 <li><a href="/blog/">blog</a></li>
             </ul>
             <div style="padding-top: 10px;">
@@ -50,31 +50,7 @@
         <div style="display: flex; justify-content: center;">
             <p id="timer" style="font-size: 36px; font-weight: bold;"></p>
         </div>
-
-        <script>
-            // https://www.w3schools.com/howto/howto_js_countdown.asp
-            var countDownDate = new Date("Mar 4, 2027 00:00:00").getTime();
-
-            var x = setInterval(function() {
-
-            var now = new Date().getTime();
-            
-            var distance = countDownDate - now;
-            
-            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
-            
-            document.getElementById("timer").innerHTML = days + " : " + hours + " : "
-            + minutes + " : " + seconds;
-            
-            if (distance < 0) {
-                clearInterval(x);
-                document.getElementById("timer").innerHTML = "🤫";
-            }
-            }, 1000);
-        </script>
+        <script type="module" src="assets/timer.js"></script>
     </footer>
 </body>
 </html>
